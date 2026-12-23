@@ -26,4 +26,6 @@ Python 3.10+, no third-party packages. JSON strings preserve Decimal values. Fee
 python -m unittest -v
 ```
 
+Fixtures are synthetic. No network calls or order placement; not investment, legal or tax advice.
+
 [MIT License](LICENSE).
