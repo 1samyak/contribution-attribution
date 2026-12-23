@@ -1,0 +1,27 @@
+{
+  "explained_return": "0.036",
+  "positions": [
+    {
+      "asset": "A",
+      "contribution": "0.048",
+      "return": "0.08",
+      "weight": "0.6"
+    },
+    {
+      "asset": "B",
+      "contribution": "-0.012",
+      "return": "-0.04",
+      "weight": "0.3"
+    },
+    {
+      "asset": "cash",
+      "contribution": "0.000",
+      "return": "0.00",
+      "weight": "0.1"
+    }
+  ],
+  "reconciled": false,
+  "reported_return": "0.0355",
+  "residual_bps": "-5.0000",
+  "residual_return": "-0.0005"
+}

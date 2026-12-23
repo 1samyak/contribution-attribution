@@ -1,0 +1,21 @@
+{
+  "positions": [
+    {
+      "asset": "A",
+      "weight": ".6",
+      "return": ".08"
+    },
+    {
+      "asset": "B",
+      "weight": ".3",
+      "return": "-.04"
+    },
+    {
+      "asset": "cash",
+      "weight": ".1",
+      "return": ".00"
+    }
+  ],
+  "reported_return": ".0355",
+  "tolerance": ".0001"
+}
